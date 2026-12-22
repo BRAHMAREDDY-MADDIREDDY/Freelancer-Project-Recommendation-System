@@ -4,6 +4,11 @@
 
 This project presents a full-stack Freelancer Project Recommendation System that provides personalized job suggestions for freelancers. It utilizes advanced machine learning techniques, including Content-Based Filtering using BERT embeddings, Neural Collaborative Filtering (NCF), and a Hybrid model that combines both methods. The system recommends freelance projects based on a user’s skills and interaction history. Key features include secure user login and registration, an interactive job browsing interface, feedback collection, and the ability to export recommended jobs for later use.
 
+
+### Repository snapshot
+
+Explore the [FastAPI entry point](main.py), [content-based recommendation](content_recommendations.py), [NCF recommendation](ncf_recommendations.py), [recommendation integration](recommendations.py), and [skill extraction](profile_extractor.py). This public snapshot contains the recommendation backend source; the full application structure described below also requires separate frontend, database modules, datasets and trained artifacts. It should not be treated as a self-contained deployed demo.
+
 ## 📦 Dataset
 
 This project uses two datasets to power the recommendation system:
@@ -49,13 +54,13 @@ This model integrates both content-based and collaborative filtering approaches 
 1. Clone the repository:
 
 ```bash
-[git clone https://github.com/DSA_1_Freelancer_Project_recommnedation_Sytstem.git](https://github.com/BRAHMAREDDY-MADDIREDDY/Freelancer-Project-Recommendation-System.git)
-cd DSA_1_Freelancer_Project_recommnedation_Sytstem
+git clone https://github.com/BRAHMAREDDY-MADDIREDDY/Freelancer-Project-Recommendation-System.git
+cd Freelancer-Project-Recommendation-System
 ```
 
-- After Cloning you will get below Project structure
+- The complete project architecture is shown below; this public repository is a partial source snapshot.
 
-## 📁 Project Structure
+## 📁 Full Project Structure (reference)
 
 ```bash
 DSA_1_Freelancer_Project_recommnedation_Sytstem/
